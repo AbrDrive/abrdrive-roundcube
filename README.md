@@ -24,7 +24,17 @@ The server's own sharing rules apply as they are, including how many people one 
 
 ## What it reads
 
-The plugin runs on your Roundcube server and calls your AbrDrive server from there. When you send a message with a link for the people on the mail, it reads your list of shares on your AbrDrive server and sends the addresses in To, Cc and Bcc there. When you send any message while signed in to AbrDrive, or a draft you opened again, it also looks in the text for AbrDrive links for people and looks them up in that list. When you save, it reads the attachment you picked into a temporary file, sends it to your AbrDrive server and removes the file. After it inserts a link, it checks in the browser that the link is in the message; the plugin does not send the message text to your AbrDrive server.
+The plugin runs on your Roundcube server and calls your AbrDrive server from there.
+
+When you open one of its windows while signed in to AbrDrive, or sign in there, the plugin reads your account's settings on your AbrDrive server, among them the upload limit and whether to show upload terms, and the names of the files and folders in My Drive. It reads the names in another folder when you open that folder. The first time after each sign-in it also sends your email address to the address set in `abrdrive_nodebalancer_url`, to find the server that holds your files. If you are signed out, opening a window sends nothing to your AbrDrive server.
+
+When you insert a link, the plugin sends your AbrDrive server the file or folder you picked, the expiry date, the password if you set one, who the link is for, and your Roundcube language (English if the plugin has no texts in yours). For a link for the people on the mail it also sends your own email address, because the share starts with it.
+
+When you send a message with a link for the people on the mail, the plugin reads your list of shares on your AbrDrive server and sends the addresses in To, Cc and Bcc there. When you send any message while signed in to AbrDrive, or a draft you opened again, it also looks in the text for AbrDrive links for people and looks them up in that list.
+
+When you save, the plugin reads your account's settings again, reads the attachment you picked into a temporary file, sends it to your AbrDrive server with its name, its type and the folder you opened, and removes the file. If you ticked the box for the upload terms, it tells the server so before it sends the file.
+
+After the plugin inserts a link, it checks in the browser that the link is in the message; it does not send the message text to your AbrDrive server.
 
 ## Requirements
 
