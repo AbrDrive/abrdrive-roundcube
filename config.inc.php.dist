@@ -1,0 +1,16 @@
+<?php
+
+// AbrDrive for Roundcube. Copy this file to config.inc.php and fill in the addresses of your own
+// AbrDrive server. Use https addresses: sign-in tokens are sent to them. With an https sign-in address the others must be https too.
+// Both of the first two are needed; they are the values the AbrDrive web app uses
+// (stsServer and nbBaseUrl in its /assets/config.json).
+
+// The sign-in address of your AbrDrive server (Identity), e.g. 'https://identity.example.com'
+$config['abrdrive_identity_url'] = '';
+
+// The address that tells which node holds a user's files (Node Balancer), e.g. 'https://nb.example.com'
+$config['abrdrive_nodebalancer_url'] = '';
+
+// Where your Terms of Use (/terms) and Disclaimer (/disclaimer) pages are; legalBaseUrl in the web app's
+// configuration. Used only for accounts that are asked to accept upload terms. Empty: no links are shown.
+$config['abrdrive_legal_url'] = '';

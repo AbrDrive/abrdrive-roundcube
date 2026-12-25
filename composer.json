@@ -1,0 +1,17 @@
+{
+    "name": "abrdrive/abrdrive",
+    "type": "roundcube-plugin",
+    "description": "AbrDrive for Roundcube: put AbrDrive share links in mails and save attachments to AbrDrive. Requires an AbrDrive server, licensed separately.",
+    "license": "MIT",
+    "homepage": "https://www.abrdrive.com",
+    "authors": [
+        { "name": "AbrDrive.com", "email": "hello@abrdrive.com" }
+    ],
+    "require": {
+        "php": ">=7.3.0",
+        "roundcube/plugin-installer": "~0.3.5"
+    },
+    "extra": {
+        "roundcube": { "min-version": "1.6.0" }
+    }
+}
